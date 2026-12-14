@@ -1,0 +1,902 @@
+[
+  {
+    "ItemId": "I001",
+    "ItemName": "Finance Analytics 1 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W001",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I002",
+    "ItemName": "Finance Analytics 1 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W001",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I003",
+    "ItemName": "Finance Analytics 1 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W001",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I004",
+    "ItemName": "Finance Analytics 1 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W001",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I005",
+    "ItemName": "Finance Analytics 1 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W001",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I006",
+    "ItemName": "Finance Analytics 2 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W002",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I007",
+    "ItemName": "Finance Analytics 2 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W002",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I008",
+    "ItemName": "Finance Analytics 2 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W002",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I009",
+    "ItemName": "Finance Analytics 2 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W002",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I010",
+    "ItemName": "Finance Analytics 2 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W002",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I011",
+    "ItemName": "Finance Analytics 3 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W003",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I012",
+    "ItemName": "Finance Analytics 3 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W003",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I013",
+    "ItemName": "Finance Analytics 3 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W003",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I014",
+    "ItemName": "Finance Analytics 3 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W003",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I015",
+    "ItemName": "Finance Analytics 3 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W003",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I016",
+    "ItemName": "Finance Analytics 4 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W004",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I017",
+    "ItemName": "Finance Analytics 4 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W004",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I018",
+    "ItemName": "Finance Analytics 4 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W004",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I019",
+    "ItemName": "Finance Analytics 4 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W004",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I020",
+    "ItemName": "Finance Analytics 4 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W004",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I021",
+    "ItemName": "Sales Analytics 1 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W005",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I022",
+    "ItemName": "Sales Analytics 1 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W005",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I023",
+    "ItemName": "Sales Analytics 1 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W005",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I024",
+    "ItemName": "Sales Analytics 1 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W005",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I025",
+    "ItemName": "Sales Analytics 1 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W005",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I026",
+    "ItemName": "Sales Analytics 2 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W006",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I027",
+    "ItemName": "Sales Analytics 2 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W006",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I028",
+    "ItemName": "Sales Analytics 2 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W006",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I029",
+    "ItemName": "Sales Analytics 2 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W006",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I030",
+    "ItemName": "Sales Analytics 2 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W006",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I031",
+    "ItemName": "Sales Analytics 3 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W007",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I032",
+    "ItemName": "Sales Analytics 3 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W007",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I033",
+    "ItemName": "Sales Analytics 3 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W007",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I034",
+    "ItemName": "Sales Analytics 3 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W007",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I035",
+    "ItemName": "Sales Analytics 3 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W007",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I036",
+    "ItemName": "Sales Analytics 4 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W008",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I037",
+    "ItemName": "Sales Analytics 4 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W008",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I038",
+    "ItemName": "Sales Analytics 4 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W008",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I039",
+    "ItemName": "Sales Analytics 4 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W008",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I040",
+    "ItemName": "Sales Analytics 4 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W008",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I041",
+    "ItemName": "IT Analytics 1 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W009",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I042",
+    "ItemName": "IT Analytics 1 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W009",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I043",
+    "ItemName": "IT Analytics 1 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W009",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I044",
+    "ItemName": "IT Analytics 1 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W009",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I045",
+    "ItemName": "IT Analytics 1 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W009",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I046",
+    "ItemName": "IT Analytics 2 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W010",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I047",
+    "ItemName": "IT Analytics 2 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W010",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I048",
+    "ItemName": "IT Analytics 2 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W010",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I049",
+    "ItemName": "IT Analytics 2 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W010",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I050",
+    "ItemName": "IT Analytics 2 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W010",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I051",
+    "ItemName": "IT Analytics 3 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W011",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I052",
+    "ItemName": "IT Analytics 3 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W011",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I053",
+    "ItemName": "IT Analytics 3 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W011",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I054",
+    "ItemName": "IT Analytics 3 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W011",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I055",
+    "ItemName": "IT Analytics 3 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W011",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I056",
+    "ItemName": "IT Analytics 4 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W012",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I057",
+    "ItemName": "IT Analytics 4 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W012",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I058",
+    "ItemName": "IT Analytics 4 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W012",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I059",
+    "ItemName": "IT Analytics 4 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W012",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I060",
+    "ItemName": "IT Analytics 4 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W012",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I061",
+    "ItemName": "Operations Analytics 1 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W013",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I062",
+    "ItemName": "Operations Analytics 1 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W013",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I063",
+    "ItemName": "Operations Analytics 1 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W013",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I064",
+    "ItemName": "Operations Analytics 1 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W013",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I065",
+    "ItemName": "Operations Analytics 1 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W013",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I066",
+    "ItemName": "Operations Analytics 2 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W014",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I067",
+    "ItemName": "Operations Analytics 2 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W014",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I068",
+    "ItemName": "Operations Analytics 2 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W014",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I069",
+    "ItemName": "Operations Analytics 2 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W014",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I070",
+    "ItemName": "Operations Analytics 2 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W014",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I071",
+    "ItemName": "Operations Analytics 3 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W015",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I072",
+    "ItemName": "Operations Analytics 3 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W015",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I073",
+    "ItemName": "Operations Analytics 3 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W015",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I074",
+    "ItemName": "Operations Analytics 3 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W015",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I075",
+    "ItemName": "Operations Analytics 3 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W015",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I076",
+    "ItemName": "Operations Analytics 4 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W016",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I077",
+    "ItemName": "Operations Analytics 4 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W016",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I078",
+    "ItemName": "Operations Analytics 4 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W016",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I079",
+    "ItemName": "Operations Analytics 4 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W016",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I080",
+    "ItemName": "Operations Analytics 4 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W016",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I081",
+    "ItemName": "HR Analytics 1 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W017",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I082",
+    "ItemName": "HR Analytics 1 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W017",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I083",
+    "ItemName": "HR Analytics 1 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W017",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I084",
+    "ItemName": "HR Analytics 1 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W017",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I085",
+    "ItemName": "HR Analytics 1 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W017",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I086",
+    "ItemName": "HR Analytics 2 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W018",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I087",
+    "ItemName": "HR Analytics 2 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W018",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I088",
+    "ItemName": "HR Analytics 2 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W018",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I089",
+    "ItemName": "HR Analytics 2 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W018",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I090",
+    "ItemName": "HR Analytics 2 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W018",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I091",
+    "ItemName": "HR Analytics 3 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W019",
+    "Governance": {
+      "CertificationStatus": "Uncertified"
+    }
+  },
+  {
+    "ItemId": "I092",
+    "ItemName": "HR Analytics 3 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W019",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I093",
+    "ItemName": "HR Analytics 3 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W019",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I094",
+    "ItemName": "HR Analytics 3 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W019",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I095",
+    "ItemName": "HR Analytics 3 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W019",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I096",
+    "ItemName": "HR Analytics 4 - Semantic Model 1",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W020",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I097",
+    "ItemName": "HR Analytics 4 - Semantic Model 2",
+    "ItemType": "SemanticModel",
+    "WorkspaceId": "W020",
+    "Governance": {
+      "CertificationStatus": "Certified"
+    }
+  },
+  {
+    "ItemId": "I098",
+    "ItemName": "HR Analytics 4 - Report 1",
+    "ItemType": "Report",
+    "WorkspaceId": "W020",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I099",
+    "ItemName": "HR Analytics 4 - Report 2",
+    "ItemType": "Report",
+    "WorkspaceId": "W020",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  },
+  {
+    "ItemId": "I100",
+    "ItemName": "HR Analytics 4 - Report 3",
+    "ItemType": "Report",
+    "WorkspaceId": "W020",
+    "Governance": {
+      "CertificationStatus": "NotApplicable"
+    }
+  }
+]
