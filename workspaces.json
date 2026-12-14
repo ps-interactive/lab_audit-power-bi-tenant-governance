@@ -1,0 +1,474 @@
+[
+  {
+    "WorkspaceId": "W001",
+    "WorkspaceName": "Finance Analytics 1",
+    "Department": "Finance",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U001",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U002",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U003",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U004",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W002",
+    "WorkspaceName": "Finance Analytics 2",
+    "Department": "Finance",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U005",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U006",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U007",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U020",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W003",
+    "WorkspaceName": "Finance Analytics 3",
+    "Department": "Finance",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U009",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U010",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U011",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U012",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W004",
+    "WorkspaceName": "Finance Analytics 4",
+    "Department": "Finance",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U013",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U014",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U015",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U016",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W005",
+    "WorkspaceName": "Sales Analytics 1",
+    "Department": "Sales",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U021",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U022",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U023",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U024",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W006",
+    "WorkspaceName": "Sales Analytics 2",
+    "Department": "Sales",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U025",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U026",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U027",
+        "Role": "Viewer"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W007",
+    "WorkspaceName": "Sales Analytics 3",
+    "Department": "Sales",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U029",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U030",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U031",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U032",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W008",
+    "WorkspaceName": "Sales Analytics 4",
+    "Department": "Sales",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U033",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U034",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U035",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U036",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W009",
+    "WorkspaceName": "IT Analytics 1",
+    "Department": "IT",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U041",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U042",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U043",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U044",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W010",
+    "WorkspaceName": "IT Analytics 2",
+    "Department": "IT",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U045",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U046",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U047",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U060",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W011",
+    "WorkspaceName": "IT Analytics 3",
+    "Department": "IT",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U049",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U050",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U051",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U052",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W012",
+    "WorkspaceName": "IT Analytics 4",
+    "Department": "IT",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U053",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U054",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U055",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U056",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W013",
+    "WorkspaceName": "Operations Analytics 1",
+    "Department": "Operations",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U061",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U062",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U063",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U064",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W014",
+    "WorkspaceName": "Operations Analytics 2",
+    "Department": "Operations",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U065",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U066",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U067",
+        "Role": "Viewer"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W015",
+    "WorkspaceName": "Operations Analytics 3",
+    "Department": "Operations",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U069",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U070",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U071",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U072",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W016",
+    "WorkspaceName": "Operations Analytics 4",
+    "Department": "Operations",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U073",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U074",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U075",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U076",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W017",
+    "WorkspaceName": "HR Analytics 1",
+    "Department": "HR",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U081",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U082",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U083",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U084",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W018",
+    "WorkspaceName": "HR Analytics 2",
+    "Department": "HR",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U085",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U086",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U087",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U100",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W019",
+    "WorkspaceName": "HR Analytics 3",
+    "Department": "HR",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U089",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U090",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U091",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U092",
+        "Role": "Admin"
+      }
+    ]
+  },
+  {
+    "WorkspaceId": "W020",
+    "WorkspaceName": "HR Analytics 4",
+    "Department": "HR",
+    "State": "Active",
+    "Users": [
+      {
+        "UserId": "U093",
+        "Role": "Member"
+      },
+      {
+        "UserId": "U094",
+        "Role": "Contributor"
+      },
+      {
+        "UserId": "U095",
+        "Role": "Viewer"
+      },
+      {
+        "UserId": "U096",
+        "Role": "Admin"
+      }
+    ]
+  }
+]
